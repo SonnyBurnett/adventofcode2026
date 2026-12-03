@@ -4,10 +4,6 @@ list_of_waypoints = ""
 for x in range(len(instructions)):
     list_of_waypoints += "roygbv"
 
-instructions0 = "obbvb"
-instructions1 = "roygbv"
-instructions2 = "vbgyor"
-instructions3 = "vvvvvv"
 
 start = 1
 list_of_points = []
